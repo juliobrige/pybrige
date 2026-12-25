@@ -1,6 +1,5 @@
 from __future__ import annotations
 
-print("DEBUG: A executar o __init__.py de UTILS")
 from .dicts import safe_get
 from .formatting import print_table
 from .io import write_json, read_json, append_json_line, pretty_print_json
