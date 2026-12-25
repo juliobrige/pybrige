@@ -6,6 +6,21 @@ e este projeto adere ao [Semantic Versioning](https://semver.org/spec/v2.0.0.htm
 
 ---
 
+## [0.6.0] - 2026-12-25
+
+### Added
+- CLI `pybrige` com os comandos `build`, `upload` e `version`.
+- Extra `pybrige[cli]` com as ferramentas `build` e `twine`.
+
+### Changed
+- Python mínimo passa a ser 3.10.
+- README e `pyproject.toml` atualizados.
+
+### Removed
+- Suporte a Python 3.8 e 3.9.
+- Mensagem de debug ao importar `utils`.
+
+
 ## [Unreleased]
 
 ### Added
